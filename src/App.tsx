@@ -139,14 +139,20 @@ export default function App() {
               <div className="px-4"><dt className="text-xs uppercase tracking-widest text-smoke">Kolaborasi</dt><dd className="mt-1 font-black sm:text-xl">{profile.collaboration}</dd></div>
             </dl>
           </div>
-          <div className="relative min-h-[420px] overflow-hidden border border-line bg-gradient-to-br from-panel via-coal to-ember/30">
-            <img src={asset(profile.assets.heroPoster)} alt="Poster latihan" className="absolute inset-0 h-full w-full object-cover object-top" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-6 pt-24">
-              <p className="eyebrow text-xs font-bold text-ember">{profile.brand} × {profile.collaboration}</p>
-              <p className="display mt-2 text-3xl font-black uppercase">Strong is a skill.<br />We coach it.</p>
-              <p className="mt-3 text-sm text-smoke">{profile.gymLocationConfigured ? profile.gymLocation : `Lokasi gym: ${profile.gymLocation}`}</p>
+          <figure className="relative mx-auto w-full max-w-[440px] shadow-2xl shadow-black/60 xl:max-w-[480px]">
+            <div className="relative aspect-[653/881] overflow-hidden border border-line bg-black bg-gradient-to-br from-panel via-coal to-ember/30">
+              <div aria-hidden className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
+                <p className="eyebrow text-xs font-bold text-ember">{profile.brand} × {profile.collaboration}</p>
+                <p className="display mt-3 text-3xl font-black uppercase">Strong is a skill.<br />We coach it.</p>
+              </div>
+              <img src={asset(profile.assets.heroPoster)} width={653} height={881} loading="eager" decoding="async" alt={`Poster ${profile.collaboration} × ${profile.brand}: Personal Trainer pricelist 12 sessions Rp 2.000.000 dan 20 sessions Rp 3.000.000, dengan personalized training program, nutrition and meal planning, serta progress tracking`} className="absolute inset-0 h-full w-full object-contain" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
             </div>
-          </div>
+            <figcaption className="border border-t-0 border-line bg-coal p-5 sm:p-6">
+              <p className="eyebrow text-xs font-bold text-ember">{profile.brand} × {profile.collaboration}</p>
+              <p className="display mt-2 text-2xl font-black uppercase sm:text-3xl">Strong is a skill. We coach it.</p>
+              <p className="mt-3 text-sm text-smoke">{profile.gymLocationConfigured ? profile.gymLocation : `Lokasi gym: ${profile.gymLocation}`}</p>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -206,7 +212,7 @@ export default function App() {
             <div className="mt-8 space-y-3 text-smoke">
               <p><strong className="text-bone">Instagram:</strong> <a className="underline decoration-ember underline-offset-4" href={profile.instagramUrl} target="_blank" rel="noreferrer">{profile.instagramHandle}</a></p>
               <p><strong className="text-bone">Lokasi:</strong> {profile.gymLocation}</p>
-              <p><strong className="text-bone">WhatsApp:</strong> {waReady ? profile.whatsappNumber : 'Belum dikonfigurasi (placeholder di data profil)'}</p>
+              <p><strong className="text-bone">WhatsApp:</strong> {waReady && waUrl(bookingMessage) ? <a className="underline decoration-ember underline-offset-4" href={waUrl(bookingMessage)!} target="_blank" rel="noreferrer">+{profile.whatsappNumber}</a> : 'Belum dikonfigurasi (placeholder di data profil)'}</p>
             </div>
           </div>
           <div className="border border-line bg-ink p-6">

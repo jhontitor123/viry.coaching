@@ -8,15 +8,15 @@
   "heroCopy": "Coaching personal untuk membangun kekuatan, komposisi tubuh, dan konsistensi — dengan program yang disesuaikan ke tujuan, level, dan jadwalmu.",
   "instagramUrl": "https://www.instagram.com/viry.coaching/",
   "instagramHandle": "@viry.coaching",
-  "whatsappNumber": "6280000000000",
-  "whatsappConfigured": false,
-  "whatsappPlaceholderNote": "PLACEHOLDER: ganti whatsappNumber dengan nomor asli format 628... lalu set whatsappConfigured menjadi true.",
-  "gymLocation": "PLACEHOLDER: isi nama & alamat gym di Batam",
-  "gymLocationConfigured": false,
+  "whatsappNumber": "6281994658295",
+  "whatsappConfigured": true,
+  "whatsappPlaceholderNote": "Nomor WhatsApp owner sudah terkonfigurasi (format internasional 628...). Untuk mengganti, ubah whatsappNumber di file ini; semua CTA membaca dari sini.",
+  "gymLocation": "Mega Gym in Batam — HU Foodcourt, Batam Centre",
+  "gymLocationConfigured": true,
   "assets": {
-    "heroPoster": "images/hero-poster.svg",
+    "heroPoster": "images/hero-poster.webp",
     "coachPortrait": "images/coach-placeholder.svg",
-    "note": "PLACEHOLDER: ganti file di public/images/ dengan foto/poster asli, atau ubah path ini. UI punya fallback gradien bila file belum ada."
+    "note": "Poster hero dari owner (public/images/hero-poster.webp, 653x881). Untuk mengganti, timpa file itu atau ubah heroPoster ke path baru di public/images/. UI punya fallback gradien bila file gagal dimuat."
   },
   "packages": [
     {

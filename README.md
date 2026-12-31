@@ -43,15 +43,34 @@ Jangan pernah deploy ke site default `core-keeper-save`.
   di `public/reels/` (total ±19,6 MB, H.264 540px), diunduh sekali dari reel
   publik tanpa login atas permintaan owner (2026-12-31). Runtime tidak scrape.
 
-### Placeholder yang perlu diisi owner
+### Sudah terisi owner
 
-1. `whatsappNumber` di `profile.json` (format `628...`), lalu set
-   `whatsappConfigured: true`. Selama belum, CTA WhatsApp menyalin template
-   pesan dan tidak membuka tautan wa.me.
-2. `gymLocation` di `profile.json`, lalu set `gymLocationConfigured: true`.
-3. Foto/poster asli menggantikan `public/images/hero-poster.svg`,
-   `public/images/coach-placeholder.svg`, `public/images/reel-placeholder.svg`
-   (atau ubah path di data).
+- **WhatsApp:** `whatsappNumber` + `whatsappConfigured: true` di
+  `src/data/profile.json` sudah terisi nomor owner (format internasional
+  `628...`, tanpa `+`/spasi). Semua CTA (`Book via WhatsApp` di pricing,
+  `Kirim via WhatsApp` di booking drawer, dan kontak) membaca nomor dari
+  data ini dan membuka `https://wa.me/<nomor>?text=...` dengan pesan
+  dinamis (paket, estimasi durasi, tujuan, level/frekuensi). Untuk
+  mengganti nomor, cukup ubah `whatsappNumber` di `profile.json` — jangan
+  hardcode nomor di komponen.
+- **Poster hero:** sudah memakai poster dari owner di
+  `public/images/hero-poster.webp` (653×881), dirujuk lewat
+  `assets.heroPoster` di `profile.json` dan ditampilkan utuh
+  (`object-contain`, rasio 653/881, caption di bawah poster). Untuk
+  mengganti, timpa file tersebut atau letakkan file baru di
+  `public/images/` lalu ubah `assets.heroPoster` ke path barunya.
+- **Lokasi gym:** `gymLocation` + `gymLocationConfigured: true` di
+  `src/data/profile.json` sudah terisi dari owner: **Mega Gym in
+  Batam — HU Foodcourt, Batam Centre**. Lokasi tampil dari data di
+  caption hero dan bagian Kontak; jangan hardcode alamat di komponen.
+  Untuk mengganti, cukup ubah `gymLocation` di `profile.json`.
+  Tautan/koordinat Google Maps tidak ditambahkan karena belum
+  diverifikasi owner.
+
+### Placeholder yang masih perlu diisi owner
+
+1. Foto asli menggantikan `public/images/coach-placeholder.svg` dan
+   `public/images/reel-placeholder.svg` (atau ubah path di data).
 
 ## Struktur
 
