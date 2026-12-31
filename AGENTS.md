@@ -24,6 +24,12 @@ Aturan kerja untuk agen yang mengerjakan website **viry.coaching** (Batam Person
   - Jangan menampilkan/menulis token atau kredensial Firebase di chat, file, atau repo.
 - **Mirror:** GitHub Pages — https://jhontitor123.github.io/viry.coaching/ (branch `main`, root, ada `.nojekyll`).
 
+## Delegasi (WAJIB)
+- **Semua urusan coding** (menulis/mengubah `index.html`, CSS, JS, konfigurasi, debug, test, deploy) untuk proyek ini dikerjakan oleh agen AI **`viry code agent`** — id `agent-693209d0-9ea4-443e-957b-973deb52d5f0`.
+- **Semua image generation** (membuat/mengedit gambar atau aset visual untuk website ini) juga lewat **`viry code agent`**.
+- Agen `viry.coaching` berperan sebagai orkestrator/desainer: menyusun brief, arah desain, dan QA — lalu mendelegasikan eksekusi kode & gambar ke `viry code agent` (mis. via `openbot.delegate_task` / `openbot.send_message`), bukan mengerjakannya sendiri.
+- Panggil `viry code agent` hanya dengan instruksi yang jelas dan konteks mandiri (path `D:\viry.coaching`, aturan di file ini, target perubahan, dan ekspektasi verifikasi).
+
 ## Alur kerja
 - Source of truth: repo GitHub; clone lokal ada di `D:\viry.coaching`.
 - Setelah mengubah file: verifikasi dengan membaca ulang file tersebut (`read`), lalu `git status --short` dan laporkan semua barisnya.
