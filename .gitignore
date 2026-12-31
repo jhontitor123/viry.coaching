@@ -6,6 +6,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Firebase CLI
+.firebase/
+
 # Dependencies / build (jika nanti ditambahkan)
 node_modules/
 dist/

@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "core-keeper-save"
+  },
+  "targets": {
+    "core-keeper-save": {
+      "hosting": {
+        "viry": [
+          "virycoaching"
+        ]
+      }
+    }
+  }
+}
