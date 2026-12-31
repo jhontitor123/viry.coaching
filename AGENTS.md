@@ -33,8 +33,12 @@ Aturan kerja untuk agen yang mengerjakan website **viry.coaching** (Batam Person
 ## Alur kerja
 - Source of truth: repo GitHub; clone lokal ada di `D:\viry.coaching`.
 - Setelah mengubah file: verifikasi dengan membaca ulang file tersebut (`read`), lalu `git status --short` dan laporkan semua barisnya.
-- Setelah perubahan selesai: commit ke `main`, push ke `origin`, lalu deploy Firebase bila perubahan perlu tayang.
-- Sebelum menandai selesai, cek URL https://virycoaching.web.app (HTTP 200) dan pastikan https://core-keeper-save.web.app tetap aman (HTTP 200).
+- Setelah perubahan selesai dan QA lolos: WAJIB tampilkan kartu tombol OpenBot (`openbot.ask_ui`) berisi **Commit**, **Push**, dan **Deploy** — jangan hanya menulis instruksi di teks.
+  - `Commit`: `git add` + commit perubahan proyek ke `main`.
+  - `Push`: commit bila perlu, lalu `git push origin main`.
+  - `Deploy`: commit + push, lalu `npm.cmd run build:firebase` dan `firebase deploy --only hosting:viry --project core-keeper-save`; jangan pernah deploy ke site default `core-keeper-save`.
+  - Tanpa klik pemilik, jangan commit, push, atau deploy.
+- Sebelum menandai **deploy** selesai, cek URL https://virycoaching.web.app (HTTP 200) dan pastikan https://core-keeper-save.web.app tetap aman (HTTP 200).
 - Jika ragu soal hosting, jangan menebak: cek `firebase.json`, `.firebaserc`, dan status project via CLI/API sebelum bertindak.
 
 ## Teknologi

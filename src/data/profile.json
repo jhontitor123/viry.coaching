@@ -1,0 +1,61 @@
+{
+  "brand": "VIRY.COACHING",
+  "collaboration": "ATLAS PRO",
+  "role": "Personal Trainer",
+  "city": "Batam",
+  "credentials": ["APKI Certified"],
+  "tagline": "Latihan terarah. Nutrisi jelas. Progres terukur.",
+  "heroCopy": "Coaching personal untuk membangun kekuatan, komposisi tubuh, dan konsistensi — dengan program yang disesuaikan ke tujuan, level, dan jadwalmu.",
+  "instagramUrl": "https://www.instagram.com/viry.coaching/",
+  "instagramHandle": "@viry.coaching",
+  "whatsappNumber": "6280000000000",
+  "whatsappConfigured": false,
+  "whatsappPlaceholderNote": "PLACEHOLDER: ganti whatsappNumber dengan nomor asli format 628... lalu set whatsappConfigured menjadi true.",
+  "gymLocation": "PLACEHOLDER: isi nama & alamat gym di Batam",
+  "gymLocationConfigured": false,
+  "assets": {
+    "heroPoster": "images/hero-poster.svg",
+    "coachPortrait": "images/coach-placeholder.svg",
+    "note": "PLACEHOLDER: ganti file di public/images/ dengan foto/poster asli, atau ubah path ini. UI punya fallback gradien bila file belum ada."
+  },
+  "packages": [
+    {
+      "id": "sessions-12",
+      "name": "12 Sessions",
+      "sessions": 12,
+      "priceIdr": 2000000,
+      "benefits": ["Personalized Training Program", "Nutrition & Meal Planning", "Progress Tracking"]
+    },
+    {
+      "id": "sessions-20",
+      "name": "20 Sessions",
+      "sessions": 20,
+      "priceIdr": 3000000,
+      "benefits": ["Personalized Training Program", "Nutrition & Meal Planning", "Progress Tracking"]
+    }
+  ],
+  "goals": [
+    {
+      "id": "fat-loss",
+      "label": "Fat Loss",
+      "focus": "Defisit kalori bertahap, latihan resistensi untuk menjaga massa otot, langkah harian, dan protein cukup.",
+      "calorieAdjustment": -400,
+      "proteinPerKg": [1.8, 2.2]
+    },
+    {
+      "id": "hypertrophy",
+      "label": "Hypertrophy",
+      "focus": "Volume progresif, teknik compound & isolasi, surplus kalori ringan, dan pemulihan tidur yang konsisten.",
+      "calorieAdjustment": 250,
+      "proteinPerKg": [1.6, 2.2]
+    },
+    {
+      "id": "mobility-recomp",
+      "label": "Mobility / Recomp",
+      "focus": "Mobilitas sendi, kekuatan fungsional, kontrol gerak, dan komposisi tubuh membaik tanpa diet ekstrem.",
+      "calorieAdjustment": -100,
+      "proteinPerKg": [1.6, 2.0]
+    }
+  ],
+  "levels": ["Pemula", "Menengah"]
+}

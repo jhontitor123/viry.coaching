@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #070707;
+  --color-coal: #101010;
+  --color-panel: #161513;
+  --color-line: #2a2723;
+  --color-bone: #f4f1ea;
+  --color-smoke: #a9a49a;
+  --color-ember: #e8552d;
+  --color-ember-bright: #ff6b3d;
+  --font-sans: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: #070707; color: #f4f1ea; font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: #e8552d; color: #fff; }
+:focus-visible { outline: 3px solid #ff6b3d; outline-offset: 3px; }
+input, select, textarea { color-scheme: dark; }
+.display { letter-spacing: -0.045em; }
+.eyebrow { letter-spacing: 0.28em; text-transform: uppercase; }
+.grain { background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); background-size: 22px 22px; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .7s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
