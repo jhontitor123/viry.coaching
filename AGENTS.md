@@ -33,7 +33,7 @@ Aturan kerja untuk agen yang mengerjakan website **viry.coaching** (Batam Person
 ## Alur kerja
 - Source of truth: repo GitHub; clone lokal ada di `D:\viry.coaching`.
 - Setelah mengubah file: verifikasi dengan membaca ulang file tersebut (`read`), lalu `git status --short` dan laporkan semua barisnya.
-- Setelah perubahan selesai dan QA lolos: WAJIB tampilkan kartu tombol OpenBot (`openbot.ask_ui`) berisi **Commit**, **Push**, dan **Deploy** — jangan hanya menulis instruksi di teks.
+- Setelah perubahan selesai dan QA lolos: WAJIB tampilkan SATU kartu tombol OpenBot (`openbot.ask_ui`) dengan TIGA tombol terpisah yang terlihat sekaligus: **Commit**, **Push**, dan **Deploy** — bukan hanya salah satu tombol, bukan digabung, dan bukan hanya teks.
   - `Commit`: `git add` + commit perubahan proyek ke `main`.
   - `Push`: commit bila perlu, lalu `git push origin main`.
   - `Deploy`: commit + push, lalu `npm.cmd run build:firebase` dan `firebase deploy --only hosting:viry --project core-keeper-save`; jangan pernah deploy ke site default `core-keeper-save`.
